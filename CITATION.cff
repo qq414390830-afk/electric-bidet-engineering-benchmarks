@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference these factory engineering benchmark baselines, please cite the archival Zenodo dataset DOI below."
+type: dataset
+title: "Electric Bidet Toilet Seat Factory Engineering Benchmark Dataset: Instant vs. Storage-Tank Energy Consumption, Multi-Mode Wash Flow Rates, and 1.0 m Packaging Drop-Test Baseline"
+version: "1.0"
+date-released: "2026-12-21"
+doi: "10.5281/zenodo.25475968"
+url: "https://doi.org/10.5281/zenodo.25475968"
+license: "CC-BY-4.0"
+authors:
+  - family-names: "Li"
+    given-names: "Zezhong"
+    affiliation: "Ningbo Heda Sanitary Ware Technology Co., Ltd."
+    website: "https://www.elecbidet.com/"
+keywords:
+  - electric bidet toilet seat
+  - instant heating vs storage tank energy consumption
+  - washlet water flow rate
+  - hospitality bathroom engineering
+  - molded EPS packaging drop test
+  - polypropylene injection molding
+  - MEP plumbing fixtures
+  - OEM sanitary ware benchmark

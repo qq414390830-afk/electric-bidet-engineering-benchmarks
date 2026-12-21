@@ -1,0 +1,10 @@
+parameter,measured_value,unit,protocol_or_notes
+product_net_weight,3.5,kg,Standard side-control electric bidet seat reference unit
+product_gross_weight,5.3,kg,"Unit with molded EPS foam, accessories, manual, and outer corrugated carton"
+derived_packaging_and_accessories_tare_weight,1.8,kg,Derived arithmetic difference (5.3 - 3.5 kg)
+molded_eps_foam_minimum_thickness,>13,mm,Two-piece molded EPS protective shell blocks
+drop_test_height,1.0,m,Internal factory packaging drop-test height
+drop_test_impact_sequence,1 corner + 3 edges + 6 faces (10 drops),impacts,"Single selected carton corner, 3 connected edges, and all 6 carton faces"
+post_drop_physical_inspection,PASS (no exterior or interior anomaly),qualitative,Inspected after opening carton following all 10 drops
+post_drop_power_on_functional_test,PASS (all functions operating normally),qualitative,Power-on functional check conducted after drop sequence
+domestic_carton_printed_stacking_limit,6,layers,Printed handling mark on pictured domestic reference corrugated carton

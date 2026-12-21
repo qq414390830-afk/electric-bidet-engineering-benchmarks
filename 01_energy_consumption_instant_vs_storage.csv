@@ -1,0 +1,3 @@
+heating_platform,ambient_temp_c,inlet_water_temp_c,active_usage_profile,active_energy_kwh_per_day,standby_profile,standby_energy_kwh_per_day,derived_active_365d_kwh_per_year,derived_standby_365d_kwh_per_year,measurement_scope
+instant_heating_tankless,23 +/- 2,15 +/- 2,10 wash + warm-air dry cycles/day,0.50,0 wash/dry cycles/day (standby),0.05,182.50,18.25,Internal factory bench reference test (Ningbo Heda)
+storage_tank_heating,23 +/- 2,15 +/- 2,10 wash + warm-air dry cycles/day,0.60,0 wash/dry cycles/day (standby),0.10,219.00,36.50,Internal factory bench reference test (Ningbo Heda)

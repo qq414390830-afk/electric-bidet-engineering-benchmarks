@@ -1,0 +1,8 @@
+mode_id,wash_mode_en,wash_mode_zh,intensity_level,flow_rate_ml_per_min,derived_flow_rate_l_per_min,measurement_scope
+M01,Posterior wash,臀洗,Low,520,0.520,Internal factory bench reference test (Ningbo Heda)
+M02,Posterior wash,臀洗,Medium,590,0.590,Internal factory bench reference test (Ningbo Heda)
+M03,Posterior wash,臀洗,High,635,0.635,Internal factory bench reference test (Ningbo Heda)
+M04,Assisted bowel / enema wash,助便,Dedicated mode,730,0.730,Internal factory bench reference test (Ningbo Heda)
+M05,Feminine wash,妇洗,Low,570,0.570,Internal factory bench reference test (Ningbo Heda)
+M06,Feminine wash,妇洗,Medium,630,0.630,Internal factory bench reference test (Ningbo Heda)
+M07,Feminine wash,妇洗,High,710,0.710,Internal factory bench reference test (Ningbo Heda)
