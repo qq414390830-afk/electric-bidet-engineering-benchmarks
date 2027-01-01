@@ -1,23 +1,54 @@
 cff-version: 1.2.0
-message: "If you reference these factory engineering benchmark baselines, please cite the archival Zenodo dataset DOI below."
+message: "If you reference these factory engineering benchmark baselines or the six-market commercial hotel TCO scenario dataset, please cite the relevant archival Zenodo DOI below."
 type: dataset
-title: "Electric Bidet Toilet Seat Factory Engineering Benchmark Dataset: Instant vs. Storage-Tank Energy Consumption, Multi-Mode Wash Flow Rates, and 1.0 m Packaging Drop-Test Baseline"
-version: "1.0"
-date-released: "2026-12-21"
-doi: "10.5281/zenodo.25475968"
-url: "https://doi.org/10.5281/zenodo.25475968"
+title: "Electric Bidet Toilet Seat Factory Engineering Benchmarks & Six-Market Commercial Hotel 10-Year Energy/Carbon TCO Datasets"
+version: "2027.01"
+date-released: "2027-01-01"
+doi: "10.5281/zenodo.25857733"
+url: "https://github.com/qq414390830-afk/electric-bidet-engineering-benchmarks"
 license: "CC-BY-4.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25475968"
+    description: "Study 1 (v1.0): Electric Bidet Toilet Seat Factory Engineering Benchmark Dataset (2026-12-21)"
+  - type: doi
+    value: "10.5281/zenodo.25857733"
+    description: "Study 2 (v1.0): Six-Market Commercial Hotel Smart Bidet 10-Year Electricity Cost and Grid-Carbon TCO Scenario Dataset (2027-01-01; derived from 10.5281/zenodo.25475968)"
 authors:
   - family-names: "Li"
     given-names: "Zezhong"
     affiliation: "Ningbo Heda Sanitary Ware Technology Co., Ltd."
     website: "https://www.elecbidet.com/"
 keywords:
+  - smart bidet
   - electric bidet toilet seat
   - instant heating vs storage tank energy consumption
+  - commercial hotel retrofit
+  - hospitality energy TCO
+  - Scope 2 grid carbon emissions
   - washlet water flow rate
-  - hospitality bathroom engineering
   - molded EPS packaging drop test
   - polypropylene injection molding
   - MEP plumbing fixtures
   - OEM sanitary ware benchmark
+references:
+  - type: dataset
+    title: "Electric Bidet Toilet Seat Factory Engineering Benchmark Dataset: Instant vs. Storage-Tank Energy Consumption, Multi-Mode Wash Flow Rates, and 1.0 m Packaging Drop-Test Baseline"
+    authors:
+      - family-names: "Li"
+        given-names: "Zezhong"
+        affiliation: "Ningbo Heda Sanitary Ware Technology Co., Ltd."
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25475968"
+    url: "https://doi.org/10.5281/zenodo.25475968"
+  - type: dataset
+    title: "Six-Market Commercial Hotel Smart Bidet and Electric Bidet Toilet Seat 10-Year Electricity Cost and Grid-Carbon TCO Scenario Dataset: Instant (Tankless) vs. Storage-Tank Heating Across US, EU, UK, Japan, South Korea, and Australia"
+    authors:
+      - family-names: "Li"
+        given-names: "Zezhong"
+        affiliation: "Ningbo Heda Sanitary Ware Technology Co., Ltd."
+    year: 2027
+    version: "1.0"
+    doi: "10.5281/zenodo.25857733"
+    url: "https://doi.org/10.5281/zenodo.25857733"
