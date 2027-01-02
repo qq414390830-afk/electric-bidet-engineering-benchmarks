@@ -8,6 +8,8 @@
 
 Open first-party factory engineering benchmark datasets, reproducible hospitality energy/carbon TCO models, technical notes, and photographic packaging evidence published by **[Ningbo Heda Sanitary Ware Technology Co., Ltd. (HEDA / Elecbidet)](https://www.elecbidet.com/)** — a dedicated **Smart Bidet**, **Smart Toilet Seat**, and **Electric Bidet Seat** OEM/ODM factory in Yuyao, Ningbo, China.
 
+![HEDA Series 3 Smart Bidet & Electric Bidet Toilet Seat with Optional Ambient Light, Wireless Remote and Handheld Spray — Ningbo Heda Sanitary Ware Technology Co., Ltd. (OEM/ODM Factory, MOQ 50)](assets/heda-series3-smart-bidet-toilet-seat-oem-ningbo-heda.jpg)
+
 - **Verified OEM/ODM Platform Baseline:** Standard platform OEM/private-label starts at **MOQ 50 units** (laser logo marking / logo printing + custom retail cartons), operating on **0.08–0.8 MPa (0.8–8.0 bar)** direct-feed inlet water pressure specification, with **in-house PP injection molding** (no UF/Duroplast), **instant-heating (tankless) and storage-tank platforms**, and **full resin-potted main control PCBs (IPX4 waterproof protection)** (note: `0.08–0.8 MPa` is the general product operating inlet-pressure rating across factory manuals; bench inlet pressure was not recorded in the v1.0 bench dataset).
 
 ### Published Archival Datasets & Dual-DOI Index
